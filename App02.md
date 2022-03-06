@@ -68,30 +68,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 04 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 05 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 06 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 07 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 08 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 09 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 10 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 11 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 12 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 13 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 14 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 15 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 16 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 17 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 18 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 19 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 20 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 21 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 22 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 23 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 24 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | BMI = 17 | Calculation Successful |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | BMI = 18 | Calculation Successful |
+| 03 | Underweight min | height = 1.625, weight = 45.5 | BMI = 19 | BMI = 19 | Calculation Successful |
+| 04 | Underweight max | height = 1.625, weight = 47.1 | BMI = 20 | BMI = 20 | Calculation Successful |
+| 05 | Underweight min | height = 1.625, weight = 45.5 | BMI = 21 | BMI = 21 | Calculation Successful |
+| 06 | Underweight max | height = 1.625, weight = 47.1 | BMI = 22 | BMI = 22 | Calculation Successful |
+| 07 | Underweight min | height = 1.625, weight = 45.5 | BMI = 23 | BMI = 23 | Calculation Successful |
+| 08 | Underweight max | height = 1.625, weight = 47.1 | BMI = 24 | BMI = 24 | Calculation Successful |
+| 09 | Underweight min | height = 1.625, weight = 45.5 | BMI = 25 | BMI = 25 | Calculation Successful |
+| 10 | Underweight max | height = 1.625, weight = 47.1 | BMI = 26 | BMI = 26 | Calculation Successful |
+| 11 | Underweight min | height = 1.625, weight = 45.5 | BMI = 27 | BMI = 27 | Calculation Successful |
+| 12 | Underweight max | height = 1.625, weight = 47.1 | BMI = 28 | BMI = 28 | Calculation Successful |
+| 13 | Underweight min | height = 1.625, weight = 45.5 | BMI = 29 | BMI = 29 | Calculation Successful |
+| 14 | Underweight max | height = 1.625, weight = 47.1 | BMI = 30 | BMI = 30 | Calculation Successful |
+| 15 | Underweight min | height = 1.625, weight = 45.5 | BMI = 31 | BMI = 31 | Calculation Successful |
+| 16 | Underweight max | height = 1.625, weight = 47.1 | BMI = 32 | BMI = 32 | Calculation Successful |
+| 17 | Underweight min | height = 1.625, weight = 45.5 | BMI = 33 | BMI = 33 | Calculation Successful |
+| 18 | Underweight max | height = 1.625, weight = 47.1 | BMI = 34 | BMI = 34 | Calculation Successful |
+| 19 | Underweight min | height = 1.625, weight = 45.5 | BMI = 35 | BMI = 35 | Calculation Successful |
+| 20 | Underweight max | height = 1.625, weight = 47.1 | BMI = 36 | BMI = 36 | Calculation Successful |
+| 21 | Underweight min | height = 1.625, weight = 45.5 | BMI = 37 | BMI = 37 | Calculation Successful |
+| 22 | Underweight max | height = 1.625, weight = 47.1 | BMI = 38 | BMI = 38 | Calculation Successful |
+| 23 | Underweight min | height = 1.625, weight = 45.5 | BMI = 39 | BMI = 39 | Calculation Successful |
+| 24 | Underweight max | height = 1.625, weight = 47.1 | BMI = 40 | BMI = 40 | Calculation Successful |
 
 
 
