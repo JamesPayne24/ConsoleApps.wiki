@@ -68,30 +68,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 160 , weight = 100 | BMI = 17 | BMI = 17 | Calculation Successful |
-| 02 | Underweight max | height = 160 , weight = 105 | BMI = 18 | BMI = 18 | Calculation Successful |
-| 03 | Underweight min | height = 160 , weight = 110 | BMI = 19 | BMI = 19 | Calculation Successful |
-| 04 | Underweight max | height = 160 , weight = 115 | BMI = 20 | BMI = 20 | Calculation Successful |
-| 05 | Underweight min | height = 160 , weight = 120 | BMI = 21 | BMI = 21 | Calculation Successful |
-| 06 | Underweight max | height = 160 , weight = 125 | BMI = 22 | BMI = 22 | Calculation Successful |
-| 07 | Underweight min | height = 160 , weight = 130 | BMI = 23 | BMI = 23 | Calculation Successful |
-| 08 | Underweight max | height = 160 , weight = 140 | BMI = 24 | BMI = 24 | Calculation Successful |
-| 09 | Underweight min | height = 160 , weight = 145 | BMI = 25 | BMI = 25 | Calculation Successful |
-| 10 | Underweight max | height = 160 , weight = 150 | BMI = 26 | BMI = 26 | Calculation Successful |
-| 11 | Underweight min | height = 160 , weight = 155 | BMI = 27 | BMI = 27 | Calculation Successful |
-| 12 | Underweight max | height = 160 , weight = 160 | BMI = 28 | BMI = 28 | Calculation Successful |
-| 13 | Underweight min | height = 160 , weight = 165 | BMI = 29 | BMI = 29 | Calculation Successful |
-| 14 | Underweight max | height = 160 , weight = 170 | BMI = 30 | BMI = 30 | Calculation Successful |
-| 15 | Underweight min | height = 160 , weight = 175 | BMI = 31 | BMI = 31 | Calculation Successful |
-| 16 | Underweight max | height = 160 , weight = 180 | BMI = 32 | BMI = 32 | Calculation Successful |
-| 17 | Underweight min | height = 160 , weight = 190 | BMI = 33 | BMI = 33 | Calculation Successful |
-| 18 | Underweight max | height = 160 , weight = 195 | BMI = 34 | BMI = 34 | Calculation Successful |
-| 19 | Underweight min | height = 160 , weight = 200 | BMI = 35 | BMI = 35 | Calculation Successful |
-| 20 | Underweight max | height = 160 , weight = 205 | BMI = 36 | BMI = 36 | Calculation Successful |
-| 21 | Underweight min | height = 160 , weight = 210 | BMI = 37 | BMI = 37 | Calculation Successful |
-| 22 | Underweight max | height = 160 , weight = 215 | BMI = 38 | BMI = 38 | Calculation Successful |
-| 23 | Underweight min | height = 152.4 , weight = 200| BMI = 39 | BMI = 39 | Calculation Successful |
-| 24 | Underweight max | height = 152.4 , weight = 205 | BMI = 40 | BMI = 40 | Calculation Successful |
+| 01 | Underweight min | height = 160 , weight = 45.5 | BMI = 17 | BMI = 17 | Calculation Successful |
+| 02 | Underweight max | height = 160 , weight = 47.1| BMI = 18 | BMI = 18 | Calculation Successful |
+| 03 | Underweight min | height = 160 , weight = 50 | BMI = 19 | BMI = 19 | Calculation Successful |
+| 04 | Underweight max | height = 160 , weight = 52.3 | BMI = 20 | BMI = 20 | Calculation Successful |
+| 05 | Underweight min | height = 160 , weight = 54.5| BMI = 21 | BMI = 21 | Calculation Successful |
+| 06 | Underweight max | height = 160 , weight = 56.8 | BMI = 22 | BMI = 22 | Calculation Successful |
+| 07 | Underweight min | height = 160 , weight = 59.1 | BMI = 23 | BMI = 23 | Calculation Successful |
+| 08 | Underweight max | height = 160 , weight = 61.4 | BMI = 24 | BMI = 24 | Calculation Successful |
+| 09 | Underweight min | height = 160 , weight = 65.9 | BMI = 25 | BMI = 25 | Calculation Successful |
+| 10 | Underweight max | height = 160 , weight = 68.2 | BMI = 26 | BMI = 26 | Calculation Successful |
+| 11 | Underweight min | height = 160 , weight = 70.5 | BMI = 27 | BMI = 27 | Calculation Successful |
+| 12 | Underweight max | height = 160 , weight = 72.7 | BMI = 28 | BMI = 28 | Calculation Successful |
+| 13 | Underweight min | height = 160 , weight = 75 | BMI = 29 | BMI = 29 | Calculation Successful |
+| 14 | Underweight max | height = 160 , weight = 77.3 | BMI = 30 | BMI = 30 | Calculation Successful |
+| 15 | Underweight min | height = 160 , weight = 79.5 | BMI = 31 | BMI = 31 | Calculation Successful |
+| 16 | Underweight max | height = 160 , weight = 81.8 | BMI = 32 | BMI = 32 | Calculation Successful |
+| 17 | Underweight min | height = 160 , weight = 86.4 | BMI = 33 | BMI = 33 | Calculation Successful |
+| 18 | Underweight max | height = 160 , weight = 88.6 | BMI = 34 | BMI = 34 | Calculation Successful |
+| 19 | Underweight min | height = 160 , weight = 90.9 | BMI = 35 | BMI = 35 | Calculation Successful |
+| 20 | Underweight max | height = 160 , weight = 93.2 | BMI = 36 | BMI = 36 | Calculation Successful |
+| 21 | Underweight min | height = 160 , weight = 95.5 | BMI = 37 | BMI = 37 | Calculation Successful |
+| 22 | Underweight max | height = 160 , weight = 97.7 | BMI = 38 | BMI = 38 | Calculation Successful |
+| 23 | Underweight min | height = 152.4 , weight = 90.9| BMI = 39 | BMI = 39 | Calculation Successful |
+| 24 | Underweight max | height = 152.4 , weight = 93.2 | BMI = 40 | BMI = 40 | Calculation Successful |
 
 
 
