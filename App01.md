@@ -69,8 +69,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. One improvement would be to add an option to retry if given an incorrect output.
+2. One extension would be to add more measurement formats.
+3. One limitation is the lack of forms.
+4. One improvement would be to add a GUI
+5. One improvement would be to reverse the measurement 
