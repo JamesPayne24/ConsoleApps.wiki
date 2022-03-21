@@ -18,17 +18,16 @@ The first version of this application will allow a tutor to enter a single mark 
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
-| 70-100 | A | First Class |
-| 60-69 | B | Upper Second Class |
-| 50-59 | C | Lower Second Class |
-| 40-49 | D | Third Class |
-| 0-39 | F | Fail |
+| 70-100 | A | 
+| 60-69 | B | 
+| 50-59 | C | 
+| 40-49 | D | 
+| 0-39 | F |
 ## Design
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
-*to be inserted by the student*
-## Testing
+![App03](https://github.com/JamesPayne24/ConsoleApps/blob/master/ConsoleAppProject/Images/chart%203%20o2.png##) Testing
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
